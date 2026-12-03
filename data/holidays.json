@@ -1,0 +1,209 @@
+
+
+{
+  "settings": {
+    "country": "TW",
+    "yearMode": "selectedYear",
+    "showWeekends": false
+  },
+  "categories": {
+    "national": {
+      "label": "台灣放假日",
+      "color": "#E58A8A"
+    },
+    "festival": {
+      "label": "其他節日",
+      "color": "#D9A441"
+    }
+  },
+  "lunarFestivals": [
+    {
+      "name": "除夕",
+      "month": 12,
+      "day": "last",
+      "category": "national"
+    },
+    {
+      "name": "春節",
+      "month": 1,
+      "days": [1, 2, 3],
+      "category": "national"
+    },
+    {
+      "name": "元宵節",
+      "month": 1,
+      "day": 15,
+      "category": "festival"
+    },
+    {
+      "name": "端午節",
+      "month": 5,
+      "day": 5,
+      "category": "national"
+    },
+    {
+      "name": "七夕",
+      "month": 7,
+      "day": 7,
+      "category": "festival"
+    },
+    {
+      "name": "中元節",
+      "month": 7,
+      "day": 15,
+      "category": "festival"
+    },
+    {
+      "name": "中秋節",
+      "month": 8,
+      "day": 15,
+      "category": "national"
+    },
+    {
+      "name": "重陽節",
+      "month": 9,
+      "day": 9,
+      "category": "festival"
+    },
+    {
+      "name": "臘八節",
+      "month": 12,
+      "day": 8,
+      "category": "festival"
+    }
+  ],
+  "solarFestivals": [
+    {
+      "name": "元旦",
+      "month": 1,
+      "day": 1,
+      "category": "national"
+    },
+    {
+      "name": "和平紀念日",
+      "month": 2,
+      "day": 28,
+      "category": "national"
+    },
+    {
+      "name": "情人節",
+      "month": 2,
+      "day": 14,
+      "category": "festival"
+    },
+    {
+      "name": "國際婦女節",
+      "month": 3,
+      "day": 8,
+      "category": "festival"
+    },
+    {
+      "name": "白色情人節",
+      "month": 3,
+      "day": 14,
+      "category": "festival"
+    },
+    {
+      "name": "愚人節",
+      "month": 4,
+      "day": 1,
+      "category": "festival"
+    },
+    {
+      "name": "兒童節",
+      "month": 4,
+      "day": 4,
+      "category": "national"
+    },
+    {
+      "name": "清明節",
+      "month": 4,
+      "day": 5,
+      "category": "national"
+    },
+    {
+      "name": "母親節",
+      "month": 5,
+      "rule": "secondSunday",
+      "category": "festival"
+    },
+    {
+      "name": "勞動節",
+      "month": 5,
+      "day": 1,
+      "category": "national"
+    },
+    {
+      "name": "國際兒童節",
+      "month": 4,
+      "day": 4,
+      "category": "national"
+    },
+    {
+      "name": "國際父親節",
+      "month": 6,
+      "rule": "thirdSunday",
+      "category": "festival"
+    },
+    {
+      "name": "台灣父親節",
+      "month": 8,
+      "day": 8,
+      "category": "festival"
+    },
+    {
+      "name": "孔子誕辰紀念日／教師節",
+      "month": 9,
+      "day": 28,
+      "category": "national"
+    },
+    {
+      "name": "國慶日",
+      "month": 10,
+      "day": 10,
+      "category": "national"
+    },
+    {
+      "name": "臺灣光復暨金門古寧頭大捷紀念日",
+      "month": 10,
+      "day": 25,
+      "category": "national"
+    },
+    {
+      "name": "萬聖節",
+      "month": 10,
+      "day": 31,
+      "category": "festival"
+    },
+    {
+      "name": "雙十一購物節",
+      "month": 11,
+      "day": 11,
+      "category": "festival"
+    },
+    {
+      "name": "聖誕夜",
+      "month": 12,
+      "day": 24,
+      "category": "festival"
+    },
+    {
+      "name": "行憲紀念日",
+      "month": 12,
+      "day": 25,
+      "category": "national"
+    },
+    {
+      "name": "聖誕節",
+      "month": 12,
+      "day": 25,
+      "category": "festival"
+    },
+    {
+      "name": "跨年夜",
+      "month": 12,
+      "day": 31,
+      "category": "festival"
+    }
+  ]
+}
