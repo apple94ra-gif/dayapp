@@ -1,0 +1,179 @@
+
+/* 日曆主畫面 */
+
+.calendar-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+/* 標題 */
+
+.calendar-header {
+  text-align: center;
+  padding: 15px 0 25px;
+}
+
+.calendar-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #51443f;
+}
+
+.calendar-header p {
+  margin-top: 7px;
+  font-size: 13px;
+  color: #b49a91;
+}
+
+/* 日曆白色區域 */
+
+.calendar-section {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(120, 90, 80, 0.07);
+}
+
+/* 年月選擇 */
+
+.date-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 25px;
+  font-size: 17px;
+  color: #51443f;
+}
+
+.date-selector select {
+  padding: 10px 12px;
+  border: 1px solid #f0dcd5;
+  border-radius: 10px;
+  background: #fff8f5;
+  color: #51443f;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* 年月標題 */
+
+.calendar-title {
+  text-align: center;
+  font-size: 23px;
+  margin: 0 0 20px;
+  color: #51443f;
+}
+
+/* 日曆格線 */
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+/* 星期 */
+
+.weekday {
+  text-align: center;
+  padding: 13px 0;
+  background: #fff1ed;
+  border-radius: 8px;
+  color: #ad8278;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* 日期 */
+
+.day {
+  min-height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 14px;
+  border-radius: 10px;
+  background: #fffaf8;
+  color: #51443f;
+  font-size: 16px;
+}
+
+/* 空白日期 */
+
+.day.empty {
+  background: transparent;
+}
+
+/* 今天 */
+
+.day.today {
+  background: #f9dfe5;
+  color: #a34d68;
+  font-weight: bold;
+  border: 1px solid #efc3d0;
+}
+
+/* 頁尾 */
+
+.calendar-footer {
+  text-align: center;
+  padding: 25px 0;
+  color: #b49a91;
+  font-size: 12px;
+}
+
+/* 手機版 */
+
+@media (max-width: 480px) {
+
+  .calendar-container {
+    padding: 12px 8px;
+  }
+
+  .calendar-header {
+    padding: 12px 0 18px;
+  }
+
+  .calendar-header h1 {
+    font-size: 24px;
+  }
+
+  .calendar-section {
+    padding: 14px 8px;
+    border-radius: 15px;
+  }
+
+  .date-selector {
+    gap: 5px;
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .date-selector select {
+    padding: 9px 5px;
+    font-size: 14px;
+  }
+
+  .calendar-title {
+    font-size: 20px;
+  }
+
+  .calendar-grid {
+    gap: 3px;
+  }
+
+  .weekday {
+    padding: 10px 0;
+    font-size: 12px;
+  }
+
+  .day {
+    min-height: 52px;
+    padding-top: 11px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,40 @@
+my-little-days/
+│
+├── index.html
+│
+├── pages/
+│   ├── home.html
+│   ├── calendar.html
+│   ├── todo.html
+│   ├── finance.html
+│   ├── notes.html
+│   └── habits.html
+│
+├── css/
+│   ├── common.css
+│   ├── layout.css
+│   ├── home.css
+│   ├── calendar.css
+│   ├── todo.css
+│   ├── finance.css
+│   └── notes.css
+│
+├── js/
+│   ├── app.js
+│   ├── navigation.js
+│   ├── calendar.js
+│   ├── holidays.js
+│   ├── todo.js
+│   ├── finance.js
+│   ├── notes.js
+│   └── habits.js
+│
+├── data/
+│   ├── holidays.json
+│   └── settings.json
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+└── README.md

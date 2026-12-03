@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>我的日曆</title>
+
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/calendar.css">
+
+  <script src="../js\js/calendar.js" defer></script>
+</head>
+
+<body>
+
+  <main class="calendar-container">
+
+    <!-- 頁面標題 -->
+    <header class="calendar-header">
+      <h1>我的日曆</h1>
+      <p>My Little Days</p>
+    </header>
+
+    <!-- 日曆主體 -->
+    <section class="calendar-section">
+
+      <!-- 年月選擇 -->
+      <div class="date-selector">
+
+        <select id="yearSelect" aria-label="選擇年份">
+        </select>
+
+        <span>年</span>
+
+        <select id="monthSelect" aria-label="選擇月份">
+        </select>
+
+        <span>月</span>
+
+      </div>
+
+      <!-- 年月標題 -->
+      <h2 id="calendarTitle" class="calendar-title"></h2>
+
+      <!-- 日期區域 -->
+      <div id="calendarGrid" class="calendar-grid">
+      </div>
+
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="calendar-footer">
+      Make every day count.
+    </footer>
+
+  </main>
+
+</body>
+</html>

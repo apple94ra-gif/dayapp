@@ -1,0 +1,180 @@
+
+{
+  "settings": {
+    "country": "TW",
+    "yearMode": "selectedYear",
+    "showWeekends": false
+  },
+  "categories": {
+    "national": {
+      "label": "台灣國定假日",
+      "color": "#E58A8A"
+    },
+    "traditional": {
+      "label": "傳統民俗節日",
+      "color": "#D9A441"
+    },
+    "international": {
+      "label": "國際節日",
+      "color": "#8C9ED6"
+    },
+    "commemorative": {
+      "label": "國際紀念日",
+      "color": "#78A995"
+    }
+  },
+  "lunarFestivals": [
+    {
+      "name": "除夕",
+      "month": 12,
+      "day": "last",
+      "category": "traditional"
+    },
+    {
+      "name": "春節",
+      "month": 1,
+      "days": [1, 2, 3],
+      "category": "traditional"
+    },
+    {
+      "name": "元宵節",
+      "month": 1,
+      "day": 15,
+      "category": "traditional"
+    },
+    {
+      "name": "端午節",
+      "month": 5,
+      "day": 5,
+      "category": "traditional"
+    },
+    {
+      "name": "七夕",
+      "month": 7,
+      "day": 7,
+      "category": "traditional"
+    },
+    {
+      "name": "中元節",
+      "month": 7,
+      "day": 15,
+      "category": "traditional"
+    },
+    {
+      "name": "中秋節",
+      "month": 8,
+      "day": 15,
+      "category": "traditional"
+    },
+    {
+      "name": "重陽節",
+      "month": 9,
+      "day": 9,
+      "category": "traditional"
+    },
+    {
+      "name": "臘八節",
+      "month": 12,
+      "day": 8,
+      "category": "traditional"
+    }
+  ],
+  "solarFestivals": [
+    {
+      "name": "元旦",
+      "month": 1,
+      "day": 1,
+      "category": "national"
+    },
+    {
+      "name": "世界癌症日",
+      "month": 2,
+      "day": 4,
+      "category": "commemorative"
+    },
+    {
+      "name": "情人節",
+      "month": 2,
+      "day": 14,
+      "category": "international"
+    },
+    {
+      "name": "國際婦女節",
+      "month": 3,
+      "day": 8,
+      "category": "commemorative"
+    },
+    {
+      "name": "白色情人節",
+      "month": 3,
+      "day": 14,
+      "category": "international"
+    },
+    {
+      "name": "世界地球日",
+      "month": 4,
+      "day": 22,
+      "category": "commemorative"
+    },
+    {
+      "name": "母親節",
+      "month": 5,
+      "rule": "secondSunday",
+      "category": "international"
+    },
+    {
+      "name": "國際兒童節",
+      "month": 6,
+      "day": 1,
+      "category": "commemorative"
+    },
+    {
+      "name": "世界環境日",
+      "month": 6,
+      "day": 5,
+      "category": "commemorative"
+    },
+    {
+      "name": "國際父親節",
+      "month": 6,
+      "rule": "thirdSunday",
+      "category": "international"
+    },
+    {
+      "name": "台灣父親節",
+      "month": 8,
+      "day": 8,
+      "category": "international"
+    },
+    {
+      "name": "萬聖節",
+      "month": 10,
+      "day": 31,
+      "category": "international"
+    },
+    {
+      "name": "世界愛滋病日",
+      "month": 12,
+      "day": 1,
+      "category": "commemorative"
+    },
+    {
+      "name": "聖誕夜",
+      "month": 12,
+      "day": 24,
+      "category": "international"
+    },
+    {
+      "name": "聖誕節",
+      "month": 12,
+      "day": 25,
+      "category": "international"
+    },
+    {
+      "name": "跨年夜",
+      "month": 12,
+      "day": 31,
+      "category": "international"
+    }
+  ]
+}
