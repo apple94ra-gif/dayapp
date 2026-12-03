@@ -9,6 +9,19 @@
   <title>My Little Days</title>
   <meta http-equiv="refresh" content="0; url=./page/calendar.html">
 </head>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(registration => {
+        console.log("PWA Service Worker 已啟動！");
+      })
+      .catch(error => {
+        console.error("Service Worker 啟動失敗：", error);
+      });
+  });
+}
+</script>
 <body>
   <p>正在開啟日曆...</p>
 </body>
