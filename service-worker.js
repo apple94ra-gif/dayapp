@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "my-little-days-v1";
+const CACHE_NAME = "my-little-days-v2";
 
 const CACHE_FILES = [
   "./",
@@ -7,42 +7,23 @@ const CACHE_FILES = [
   "./manifest.json",
 
   // Pages
-  "./pages/home.html",
-  "./pages/calendar.html",
-  "./pages/todo.html",
-  "./pages/finance.html",
-  "./pages/notes.html",
-  "./pages/habits.html",
+  "./page/calendar.html",
 
   // CSS
-  "./css/common.css",
-  "./css/layout.css",
-  "./css/home.css",
   "./css/calendar.css",
-  "./css/todo.css",
-  "./css/finance.css",
-  "./css/notes.css",
 
   // JavaScript
-  "./js/app.js",
-  "./js/navigation.js",
   "./js/calendar.js",
   "./js/holidays.js",
-  "./js/todo.js",
-  "./js/finance.js",
-  "./js/notes.js",
-  "./js/habits.js",
 
   // Data
   "./data/holidays.json",
-  "./data/settings.json",
 
-  // App Icons
+  // Icons
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png"
 ];
 
-// 安裝：建立快取
 self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
@@ -51,7 +32,6 @@ self.addEventListener("install", event => {
   );
 });
 
-// 啟用：清除舊版本快取
 self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys().then(keys =>
@@ -64,7 +44,6 @@ self.addEventListener("activate", event => {
   );
 });
 
-// 讀取：優先使用快取
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
 
