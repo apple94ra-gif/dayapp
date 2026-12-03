@@ -177,3 +177,75 @@
     font-size: 14px;
   }
 }
+
+
+/* ==============================
+   節日顯示樣式
+============================== */
+
+/* 日期格改成上下排列 */
+.day {
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+/* 節日名稱 */
+.holiday-label {
+  display: block;
+  width: 100%;
+  padding: 0 2px;
+  font-size: 10px;
+  line-height: 1.3;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* 有節日的日期 */
+.day.has-holiday {
+  background: #fff8f5;
+}
+
+/* 今天優先保留粉色背景 */
+.day.today.has-holiday {
+  background: #f9dfe5;
+}
+
+/* 手機版節日文字 */
+@media (max-width: 480px) {
+
+  .holiday-label {
+    font-size: 9px;
+  }
+
+  .day {
+    min-height: 60px;
+    gap: 4px;
+  }
+
+}
+/* 星期六、星期日 */
+.day.weekend {
+  background-color: #EAF3FF;
+  color: #4A78B8;
+}
+
+
+/* 其他節日：淡黃色 */
+.day.holiday-festival {
+  background-color: #FFF0CC;
+  color: #A66A00;
+}
+
+/* 台灣放假日：粉紅色 */
+.day.holiday-national {
+  background-color: #FCE4E4;
+  color: #C62828;
+}
+
+/* 今天的日期維持原本的特殊標記 */
+.day.today {
+  border: 2px solid #E58A9A;
+}
+

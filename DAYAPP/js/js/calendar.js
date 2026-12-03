@@ -70,6 +70,11 @@ function renderCalendar() {
 
     calendarGrid.appendChild(cell);
 
+    // 載入當月節日
+  if (window.renderCalendarHolidays) {
+    window.renderCalendarHolidays(year, month);
+  }
+
   });
 
   // 建立月初空白格
@@ -90,6 +95,17 @@ function renderCalendar() {
 
     dayCell.className = "day";
     dayCell.textContent = day;
+
+    // 星期六、星期日標記
+    const date = new Date(year, month - 1, day);
+
+    if (date.getDay() === 0 || date.getDay() === 6) {
+    dayCell.classList.add("weekend");
+    }
+
+    // 建立日期識別碼，提供節日系統使用
+    dayCell.dataset.date =
+      `${year}${String(month).padStart(2, "0")}${String(day).padStart(2, "0")}`;
 
     // 標記今天
     if (
