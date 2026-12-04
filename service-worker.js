@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "my-little-days-v1.0.1";
+const CACHE_NAME = "my-little-days-v1.0.2";
 
 const CACHE_FILES = [
   "./",
