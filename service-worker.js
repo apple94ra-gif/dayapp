@@ -16,16 +16,30 @@ const CACHE_FILES = [
   "./js/update.js",
 
   "./data/holidays.json",
-  
+
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png"
 ];
 
-// INSTALL：下載新版資源
+// INSTALL：強制下載最新資源
 self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(CACHE_FILES))
+      .then(cache =>
+        Promise.all(
+          CACHE_FILES.map(async file => {
+            const response = await fetch(file, {
+              cache: "reload"
+            });
+
+            if (!response.ok) {
+              throw new Error("下載失敗：" + file);
+            }
+
+            await cache.put(file, response);
+          })
+        )
+      )
       .then(() => self.skipWaiting())
   );
 });
