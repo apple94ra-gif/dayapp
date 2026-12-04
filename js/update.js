@@ -3,7 +3,7 @@
    My Little Days - Auto Update
 ============================== */
 
-const APP_VERSION = "1.0.2";
+const APP_VERSION = "1.0.3";
 
 let refreshing = false;
 
