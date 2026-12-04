@@ -1,6 +1,7 @@
 my-little-days/
 │
 ├── index.html
+├── manifest.json
 │
 ├── pages/
 │   ├── home.html
@@ -35,6 +36,6 @@ my-little-days/
 │
 ├── assets/
 │   ├── images/
-│   └── icons/
+│   └── icons/ 圖片
 │
 └── README.md

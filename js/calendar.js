@@ -1,5 +1,4 @@
 
-// 取得 HTML 元素
 const yearSelect = document.getElementById("yearSelect");
 const monthSelect = document.getElementById("monthSelect");
 const calendarGrid = document.getElementById("calendarGrid");
@@ -70,11 +69,6 @@ function renderCalendar() {
 
     calendarGrid.appendChild(cell);
 
-    // 載入當月節日
-  if (window.renderCalendarHolidays) {
-    window.renderCalendarHolidays(year, month);
-  }
-
   });
 
   // 建立月初空白格
@@ -100,7 +94,7 @@ function renderCalendar() {
     const date = new Date(year, month - 1, day);
 
     if (date.getDay() === 0 || date.getDay() === 6) {
-    dayCell.classList.add("weekend");
+      dayCell.classList.add("weekend");
     }
 
     // 建立日期識別碼，提供節日系統使用
@@ -120,6 +114,11 @@ function renderCalendar() {
 
     calendarGrid.appendChild(dayCell);
 
+  }
+
+  // 日曆建立完成後，載入當月節日
+  if (window.renderCalendarHolidays) {
+    window.renderCalendarHolidays(year, month);
   }
 
 }
